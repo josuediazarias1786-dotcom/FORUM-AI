@@ -1,0 +1,39 @@
+# Credenciales y secretos
+.env
+.env.*
+*.key
+*.pem
+id_rsa
+id_rsa.pub
+credentials.json
+
+# Configuración local
+config.local.*
+config.dev.*
+
+# Copias de seguridad y datos sensibles
+backup/
+*.bak
+*.sqlite3
+dump.sql
+
+# Dependencias (por si se añade código en el futuro)
+node_modules/
+vendor/
+__pycache__/
+*.pyc
+venv/
+
+# Ficheros temporales y de registro
+*.log
+*.tmp
+*.swp
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
