@@ -1,39 +1,45 @@
-# Credenciales y secretos
+# ===== Credenciales y secretos =====
 .env
 .env.*
+!.env.example
 *.key
 *.pem
 id_rsa
 id_rsa.pub
 credentials.json
 
-# Configuración local
+# ===== Configuración local =====
 config.local.*
 config.dev.*
 
-# Copias de seguridad y datos sensibles
+# ===== Copias de seguridad y datos sensibles =====
 backup/
 *.bak
 *.sqlite3
+*.db
 dump.sql
 
-# Dependencias (por si se añade código en el futuro)
+# ===== Dependencias =====
 node_modules/
 vendor/
 __pycache__/
 *.pyc
 venv/
 
-# Ficheros temporales y de registro
+# ===== Salidas de compilación =====
+dist/
+build/
+
+# ===== Ficheros temporales y de registro =====
 *.log
 *.tmp
 *.swp
 
-# Sistema operativo
+# ===== Sistema operativo =====
 .DS_Store
 Thumbs.db
 desktop.ini
 
-# Editores
+# ===== Editores =====
 .vscode/
 .idea/
